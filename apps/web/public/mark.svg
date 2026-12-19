@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 720 720">
+  <title>Aether</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      #front { fill: #629df8 }
+      #foot { fill: #316bd1 }
+    }
+  </style>
+  <path fill="#14315d" d="M468 114 707 606H502L358 311Z"/>
+  <path fill="#1c50ad" d="M468 114 636 460 367 311Z"/>
+  <path id="foot" fill="#245cc8" d="M636 460 707 606H502L492 586Z"/>
+  <path id="front" fill="#2b62d5" d="M14 606 268 114H468L368 311 235 606Z"/>
+</svg>

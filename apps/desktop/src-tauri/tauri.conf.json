@@ -1,0 +1,15 @@
+{
+ "$schema": "../../../node_modules/@tauri-apps/cli/config.schema.json",
+ "productName": "Aether",
+ "version": "2.2.0",
+ "identifier": "local.aether.workbench",
+ "build": {"frontendDist": "../../web/dist"},
+ "app": {"windows": [], "security": {"csp": null}},
+ "bundle": {
+   "active":true,
+   "targets":["nsis"],
+   "icon":["icons/icon.ico"],
+   "resources":{"server/":"server/"},
+   "windows": {"webviewInstallMode":{"type":"downloadBootstrapper"},"nsis":{"compression":"zlib","installerHooks":"installer.nsh","installMode":"currentUser","languages":["SimpChinese","English"],"installerIcon":"icons/icon.ico","uninstallerIcon":"icons/icon.ico"}}
+ }
+}

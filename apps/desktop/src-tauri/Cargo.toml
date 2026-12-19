@@ -1,0 +1,17 @@
+[package]
+name = "aether"
+version = "2.2.0"
+edition = "2021"
+description = "Aether 本地数据分析工作台"
+authors = ["Aether"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+getrandom = "0.3"
+
+[profile.release]
+strip = true
+codegen-units = 16

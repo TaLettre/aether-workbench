@@ -1,0 +1,24 @@
+{
+  "name": "aether-workbench",
+  "private": true,
+  "version": "2.2.0",
+  "type": "module",
+  "workspaces": [
+    "apps/web",
+    "packages/api-client"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @aether/web",
+    "check": "npm run check -w @aether/web",
+    "build": "npm run check && npm run build -w @aether/web",
+    "icons": "tauri icon apps/web/public/mark.svg -o apps/desktop/src-tauri/icons",
+    "api:types": "openapi-typescript packages/api-client/openapi.json -o packages/api-client/schema.ts"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "openapi-typescript": "^7.13.0"
+  },
+  "dependencies": {
+    "@antonz/python-wasi": "^3.12.0"
+  }
+}
