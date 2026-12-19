@@ -63,8 +63,12 @@ pytest.ini
 playwright-report/
 
 # Local notes, examples and release materials
-/docs/
+/docs/*
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/*.png
 /examples/
 /*.md
+!/README.md
 /.prettierrc.json
 /pyproject.toml
